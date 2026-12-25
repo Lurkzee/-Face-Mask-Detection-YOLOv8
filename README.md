@@ -96,7 +96,6 @@ Buka notebook di Google Colab, pilih GPU, dan sesuaikan lokasi dataset ZIP dan f
 - Model: [Ultralytics YOLOv8](https://docs.ultralytics.com/models/yolov8/).
 - Dataset publik: [Mask Wearing, Roboflow Universe, versi 1](https://universe.roboflow.com/roboflow-universe-projects/mask-wearing-iskms/dataset/1).
 - Integrasi kamera: [OpenCV](https://opencv.org/).
-- ChatGPT digunakan sebagai alat bantu penyusunan dan pemeriksaan kode, pengolahan hasil, serta penyusunan laporan. Citra primer tidak dihasilkan menggunakan AI generatif.
 
 Repositori ini ditujukan untuk dokumentasi akademik. Jangan mempublikasikan data atau dokumentasi yang memperlihatkan wajah subjek tanpa persetujuan yang sesuai.
 
