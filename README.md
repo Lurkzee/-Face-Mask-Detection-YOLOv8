@@ -4,9 +4,9 @@ Proyek akhir UAS Pembelajaran Mesin Lanjut (ECS60233), Program Studi Teknik Komp
 
 ## Anggota kelompok
 
-- Adinda Dewi Erlianna Pasaribu
-- Bima Setia Pratama
-- Rintan Amorade
+- Adinda Dewi Erlianna Pasaribu (2311511014)
+- Bima Setia Pratama (2311512018)
+- Rintan Amorade (2311513044)
 
 ## Deskripsi
 
