@@ -91,7 +91,7 @@ Tekan Q untuk menutup jendela aplikasi. Untuk benchmark, siapkan kembali 75 citr
 
 Buka notebook di Google Colab, pilih GPU, dan sesuaikan lokasi dataset ZIP dan folder hasil di Google Drive. Notebook berisi proses mulai dari persiapan dataset hingga evaluasi dan pengamatan realtime. Dataset primer dan citra evaluasi disimpan terpisah serta hanya dibagikan kepada pihak yang berwenang. Riwayat output notebook yang memuat gambar wajah perlu diperlakukan sebagai dokumentasi terbatas.
 
-## Sumber dan penggunaan AI
+## Sumber
 
 - Model: [Ultralytics YOLOv8](https://docs.ultralytics.com/models/yolov8/).
 - Dataset publik: [Mask Wearing, Roboflow Universe, versi 1](https://universe.roboflow.com/roboflow-universe-projects/mask-wearing-iskms/dataset/1).
