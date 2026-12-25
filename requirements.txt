@@ -1,0 +1,7 @@
+# Dependensi inti proyek; versi lengkap environment lokal dapat dicatat dengan pip freeze.
+ultralytics==8.4.255
+opencv-python
+numpy
+pandas
+matplotlib
+PyYAML
